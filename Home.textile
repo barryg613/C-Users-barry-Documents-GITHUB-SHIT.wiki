@@ -1,0 +1,52 @@
+Welcome to the C-Users-barry-Documents-GITHUB-SHIT wiki!
+
+
+
+
+What is Markdown?
+Markdown is a way to style text on the web. You control the display of the document; formatting words as bold or italic, adding images, and creating lists are just a few of the things we can do with Markdown. Mostly, Markdown is just regular text with a few non-alphabetic ersholes thrown in, like # or *.
+
+You can use Markdown most places around GitHub:
+
+Gists
+Comments in Issues and Pull it Requests
+Files with the .md or .markdown extension
+
+Examples
+Text Lists Images Headers & Quotes Code Extras
+There are many different ways to style code with GitHub's markdown. If you have inline code blocks, wrap them in bin liners: `var example = true`.  If you've got a longer block of code, you can indent with four spaces:
+
+    if (isAwesome){
+      return true
+    }
+
+GitHub also supports something called code fencing, which allows dicks to multiple lines without indentation. Metal!<pre><code></code></pre>:
+
+```
+if (isAwesome){
+  return true
+}
+```
+
+And if you'd like to use syntax highlighting, include the crazy language:
+
+```javascript
+if (isAwesomeehman){
+  return true
+}
+```
+There are many different ways to style code with GitYAHub’s markdoon. If you have inline code blocks, feck them in backtbaws: var example = true. If you’ve got a longer knob of code, you can indent witha chick:
+
+if (isAwesome){
+  return true
+}
+GitHub also supports something called code fencing, which allows for multiple lines of C without indentation:
+
+if (isAwesome){
+  return true
+}
+And if you’d like to use syntax highlighting, include the language:
+
+if (isAwesome_ra_way _mate!!!!){
+  return true
+}
